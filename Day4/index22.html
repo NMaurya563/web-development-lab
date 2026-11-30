@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        body{
+            background: #1f1f1f;
+            color: #f2f2f2;
+        }
+        #main {
+            padding: 36px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 56px;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        input{
+            width: 190px;
+            padding: 6px 8px;
+            border: 1px solid #787878;
+            background: #2b2b2b;
+            color: #f2f2f2;
+            outline: none;
+            font-size: 14px;
+            border-radius: 2px;
+        }
+
+        input::placeholder{
+            color: #8e8e8e;
+        }
+
+        input[type="submit"]{
+            width: fit-content;
+            padding: 4px 10px;
+            background: #f0f0f0;
+            color: #111;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        #cards{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            width: 330px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            padding: 28px 22px;
+            border: 1px solid #5b5b5b;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.02);
+            box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+        }
+
+        .profile {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card h3{
+            font-size: 28px;
+            line-height: 1;
+        }
+
+        .card h5{
+            font-size: 20px;
+            line-height: 1.1;
+            color: #e6e6e6;
+        }
+
+        .card p{
+            color: #d6d6d6;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div id = "main"> 
+    <form action="">
+        <input type = "text" placeholder="profile pic">
+        <input type = "text" placeholder="name">
+        <input type = "text" placeholder="occupation">
+        <input type = "text" placeholder="Info">
+        <input type = "submit">
+    </form>
+
+    <div id = "cards"></div>
+    </div>
+
+
+    <script src="js22.js"></script>
+
+</body>
+</html>
