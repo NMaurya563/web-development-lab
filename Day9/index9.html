@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toast Notification</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 min-h-screen flex items-center justify-center">
+
+  <!-- Buttons (for JS practice) -->
+  <div class="space-x-4">
+    <button id="successBtn"
+      class="px-5 py-2 rounded-lg bg-green-500 hover:bg-green-600 text-white font-medium">
+      Success
+    </button>
+
+    <button id="errorBtn"
+      class="px-5 py-2 rounded-lg bg-red-500 hover:bg-red-600 text-white font-medium">
+      Error
+    </button>
+
+    <button id="warningBtn"
+      class="px-5 py-2 rounded-lg bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
+      Warning
+    </button>
+
+    <button id="infoBtn"
+      class="px-5 py-2 rounded-lg bg-blue-500 hover:bg-blue-600 text-white font-medium">
+      Info
+    </button>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer"
+       class="fixed top-5 right-5 flex flex-col gap-4 z-50">
+
+    <!-- Success Toast -->
+    <div class="toast hidden w-80 bg-white rounded-xl shadow-xl border-l-4 border-green-500 p-4 flex items-start gap-3">
+
+      <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">
+        ✓
+      </div>
+
+      <div class="flex-1">
+        <h3 class="font-semibold text-gray-800">Success</h3>
+        <p class="text-sm text-gray-500">
+          Your changes have been saved successfully.
+        </p>
+      </div>
+
+      <button class="text-gray-400 hover:text-gray-700 text-lg">&times;</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
